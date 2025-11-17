@@ -9,7 +9,7 @@ struct MainHubView: View {
     @EnvironmentObject var progressStore: JourneyProgressStore
     
     var body: some View {
-        NavigationStack {
+        NavigationView {
             ScrollView {
                 VStack(spacing: 0) {
                     // Header
